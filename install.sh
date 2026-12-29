@@ -24,9 +24,9 @@ EOF
 install_to() {
     local dest="$1"
     mkdir -p "$dest/scripts" "$dest/templates"
-    cp "$SRC/SKILL.md" "$dest/SKILL.md"
-    cp "$SRC/scripts/check-desktop-integration.sh" "$dest/scripts/"
-    cp "$SRC/templates/example.desktop" "$dest/templates/"
+    cp "$SRC/skills/$SKILL_NAME/SKILL.md" "$dest/SKILL.md"
+    cp "$SRC/skills/$SKILL_NAME/scripts/check-desktop-integration.sh" "$dest/scripts/"
+    cp "$SRC/skills/$SKILL_NAME/templates/example.desktop" "$dest/templates/"
     chmod +x "$dest/scripts/check-desktop-integration.sh"
     echo "installed: $dest/SKILL.md"
 }

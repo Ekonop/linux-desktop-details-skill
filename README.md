@@ -18,17 +18,17 @@ surface is.
 
 ## What's inside
 
-- [`SKILL.md`](SKILL.md) — the skill itself. One identity used everywhere,
+- [`skills/linux-desktop-details/SKILL.md`](skills/linux-desktop-details/SKILL.md) — the skill itself. One identity used everywhere,
   icons on every surface, desktop-entry correctness, fonts/scaling, theme,
   tray/notifications, window behaviour, file and system integration,
   accessibility, packaging, common failure modes with causes, and a
   13-point verification gate. Covers Qt6, GTK4, Tauri, and Electron where
   they differ; KDE and GNOME; Wayland and X11.
-- [`scripts/check-desktop-integration.sh`](scripts/check-desktop-integration.sh)
+- [`skills/linux-desktop-details/scripts/check-desktop-integration.sh`](skills/linux-desktop-details/scripts/check-desktop-integration.sh)
   — checks a `.desktop` file and its icon installation (validation, identity
   keys, `Exec` resolvability, icon sizes present in the hicolor theme) and
   reports errors vs warnings.
-- [`templates/example.desktop`](templates/example.desktop) — a commented,
+- [`skills/linux-desktop-details/templates/example.desktop`](skills/linux-desktop-details/templates/example.desktop) — a commented,
   valid desktop entry to copy and adapt.
 - [`install.sh`](install.sh) — installs the skill into agent skill
   directories (idempotent).
@@ -36,6 +36,15 @@ surface is.
 ## Install
 
 ```sh
+# Cross-agent installers (Claude Code, Codex, Cursor, Copilot, ...):
+npx skills add Ekonop/linux-desktop-details-skill
+gh skill install Ekonop/linux-desktop-details-skill linux-desktop-details
+
+# Claude Code plugin marketplace:
+#   /plugin marketplace add Ekonop/linux-desktop-details-skill
+#   /plugin install linux-desktop-details@linux-desktop-details-skill
+
+# Or clone and use the installer:
 git clone https://github.com/Ekonop/linux-desktop-details-skill.git
 cd linux-desktop-details-skill
 ./install.sh            # auto-detect: installs where agent dirs exist
@@ -62,7 +71,7 @@ its verification gate on this app".
 Check an installed app directly:
 
 ```sh
-scripts/check-desktop-integration.sh ~/.local/share/applications/io.github.you.myapp.desktop
+skills/linux-desktop-details/scripts/check-desktop-integration.sh ~/.local/share/applications/io.github.you.myapp.desktop
 ```
 
 ## Companion skill
