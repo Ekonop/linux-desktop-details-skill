@@ -1,0 +1,33 @@
+[Desktop Entry]
+# Copy to ~/.local/share/applications/<app-id>.desktop (user install) or
+# /usr/share/applications/<app-id>.desktop (system install).
+# The file basename, the Wayland app_id / X11 WM_CLASS, and the icon name
+# must all be the same app ID or the shell shows a generic icon and a
+# duplicate taskbar entry. Validate with: desktop-file-validate <file>
+Type=Application
+Version=1.0
+Name=My App
+GenericName=Activity Monitor
+Comment=Watch what your agents are doing on this machine
+# Exec: binary on PATH or absolute path; %U = URLs, %F = files. No shell syntax.
+Exec=myapp %U
+TryExec=myapp
+# Icon: theme name only, no extension, no path. Install the artwork into
+# ~/.local/share/icons/hicolor/{scalable,16x16,...,512x512}/apps/ and a
+# monochrome variant as symbolic/apps/<app-id>-symbolic.svg.
+Icon=io.github.you.myapp
+Terminal=false
+Categories=System;Monitor;
+Keywords=monitor;activity;watch;agents;
+StartupNotify=true
+# X11 identity; on Wayland the app must set app_id to the same value
+# (Qt: setDesktopFileName, GTK: application_id, Tauri: identifier).
+StartupWMClass=io.github.you.myapp
+# Uncomment when the app handles files/URLs, and keep %F/%U in Exec:
+# MimeType=text/plain;x-scheme-handler/myapp;
+# Right-click launcher actions:
+Actions=new-window;
+
+[Desktop Action new-window]
+Name=New Window
+Exec=myapp --new-window
