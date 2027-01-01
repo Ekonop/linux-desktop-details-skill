@@ -1,5 +1,7 @@
 # linux-desktop-details-skill
 
+![Type](https://img.shields.io/badge/type-Agent%20Skill-0284c7?style=flat-square) ![Platform](https://img.shields.io/badge/platform-Linux%20Desktop%20(Wayland)-1f2937?style=flat-square) ![Standards](https://img.shields.io/badge/specs-freedesktop.org-0f766e?style=flat-square)
+
 An agent skill covering the small Linux desktop-integration details coding
 agents reliably forget: the icon in alt-tab and the taskbar, the app-menu
 entry, Wayland `app_id` / `StartupWMClass` identity matching, fonts and
