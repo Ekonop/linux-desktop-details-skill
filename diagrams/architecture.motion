@@ -1,0 +1,22 @@
+diagram flow
+name architecture
+title Linux Desktop Integration Checklist
+desc Agent skill ensuring coding agents get icons, Wayland app_id identity, .desktop entries, fonts, themes, and verification right on Linux desktops.
+band Wayland · freedesktop.org · KDE / GNOME
+accent #0284c7
+speed 1.0
+
+node app "App Build" col=0 icon=box tag="GUI / tray app"
+  item "Wayland app_id matching"
+  item "Crisp SVG/PNG icons"
+
+node integrate "Desktop Entry" col=1 icon=layers tag="freedesktop specs"
+  item ".desktop + StartupWMClass"
+  item "Fonts, theme & tray icon"
+
+node gate "Verification Gate" col=2 icon=shield tag="real desktop"
+  item "Alt-tab & taskbar check"
+  item "App menu & tray check"
+
+link app integrate "wire metadata" sub="XDG paths" style=fwd tone=signal
+link integrate gate "inspect visually" sub="no generic icons" style=fwd tone=media
