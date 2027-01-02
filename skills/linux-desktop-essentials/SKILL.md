@@ -1,10 +1,10 @@
 ---
-name: linux-desktop-details
+name: linux-desktop-essentials
 description: The small Linux desktop-integration details coding agents forget — icons in alt-tab/taskbar/app menu/tray/notifications, Wayland app_id and StartupWMClass identity matching, desktop entries, fonts and antialiasing, system theme, tray and notifications, window behaviour, MIME/file integration, XDG dirs, autostart/systemd/polkit/portals, accessibility, packaging, and a verification gate. Use whenever building, fixing, packaging, or polishing a Linux GUI app (Qt, GTK, Tauri, Electron, Flutter) or when an app shows a generic icon, wrong name, duplicate taskbar entry, blurry text, or does not appear in the app menu.
 license: MIT
 ---
 
-# Linux Desktop Details Agents Forget
+# Linux Desktop Essentials Agents Forget
 
 A Linux GUI app is not done when the window opens from a terminal. It is done
 when a stranger finds it in the app menu, launches it from there, and sees the

@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "linux-desktop-details",
+  "name": "linux-desktop-essentials",
   "version": "1.0.0",
   "description": "Linux desktop-integration details coding agents forget: icons, app identity, desktop entries, fonts, theme, tray, and a verification gate.",
   "license": "MIT"

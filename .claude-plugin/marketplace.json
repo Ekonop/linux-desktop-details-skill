@@ -1,16 +1,16 @@
 {
-  "name": "linux-desktop-details-skill",
+  "name": "linux-desktop-essentials-skill",
   "owner": {
     "name": "Vansh Pratap Singh"
   },
   "plugins": [
     {
-      "name": "linux-desktop-details",
+      "name": "linux-desktop-essentials",
       "description": "Linux desktop-integration details coding agents forget: icons, app identity, desktop entries, fonts, theme, tray, and a verification gate.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/linux-desktop-details"
+        "./skills/linux-desktop-essentials"
       ]
     }
   ]
